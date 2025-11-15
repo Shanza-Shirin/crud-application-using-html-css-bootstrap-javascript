@@ -1,0 +1,252 @@
+/* ---------- Base Layout ---------- */
+body {
+  background: #f5f7fa;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  padding: 20px;
+}
+
+section {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.newUser {
+  background: #198754;
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 50px; /* makes it pill-shaped */
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newUser:hover {
+  background: #157347;
+}
+
+/* ---------- Table Styles ---------- */
+.table {
+  margin-top: 25px;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.table thead {
+  background: #007bff;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  font-size: 14px;
+}
+
+.table thead th {
+  padding: 12px 10px;
+}
+
+.table tbody td {
+  padding: 10px;
+  vertical-align: middle;
+}
+
+.table tbody tr:nth-child(even) {
+  background: #f8fbff;
+}
+
+.table tbody tr:hover {
+  background: #eef5ff;
+}
+
+
+
+/* ---------- Table Buttons ---------- */
+td button {
+  border: none;
+  margin: 3px;
+  background: transparent;
+  transition: 0.2s;
+}
+
+td button i {
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+td .btn-success i {
+  color: #22bb33;
+}
+
+td .btn-primary i {
+  color: #007bff;
+}
+
+td .btn-danger i {
+  color: #ff3333;
+}
+
+td button:hover i {
+  transform: scale(1.2);
+  opacity: 0.8;
+}
+
+/* ---------- Modal Styles ---------- */
+.modal-content {
+  border-radius: 20px;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.modal-header {
+  background: linear-gradient(135deg, #007bff, #00b4d8);
+  color: #fff;
+  padding: 15px 25px;
+  border: none;
+}
+
+/* Body */
+.modal-body {
+  background: #f9fbff;
+  padding: 25px;
+}
+
+/* ---------- Form Layout ---------- */
+.modal-body form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+/* Image Holder */
+.imgholder {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.2);
+  background: #fff;
+  transition: 0.3s;
+}
+
+.imgholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imgholder:hover {
+  transform: scale(1.02);
+}
+
+.upload {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.imgholder:hover .upload {
+  display: flex;
+}
+
+.upload i {
+  color: #fff;
+  font-size: 38px;
+}
+
+.upload input {
+  display: none;
+}
+
+/* ---------- Input Fields ---------- */
+.inputField {
+  flex-basis: 65%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 25px;
+  padding: 15px 0;
+}
+
+.inputField div {
+  display: flex;
+  flex-direction: column;
+}
+
+.inputField label {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.inputField input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #cfd8ff;
+  background: #fff;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.inputField input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.2);
+  outline: none;
+}
+
+/* ---------- Footer Buttons ---------- */
+.modal-footer {
+  background: #f1f5ff;
+  border: none;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: end;
+  gap: 10px;
+}
+
+.modal-footer .btn {
+  border-radius: 8px;
+  font-weight: 500;
+  padding: 8px 20px;
+}
+
+.modal-footer .btn-primary {
+  background: linear-gradient(135deg, #007bff, #00b4d8);
+  border: none;
+}
+
+.modal-footer .btn-primary:hover {
+  background: linear-gradient(135deg, #0056b3, #0096c7);
+}
+
+/* ---------- Read Data Modal ---------- */
+#readData .imgholder {
+  border-radius: 20px;
+  width: 200px;
+  height: 200px;
+  box-shadow: none;
+  background: #fff;
+}
+
+#readData .inputField input {
+  background: #eef3ff;
+  border: none;
+  color: #444;
+}
